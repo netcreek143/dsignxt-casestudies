@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <title> Woodscape Infrastructure - Building Structured Spaces for Modern Businesses </title>
+      <meta name="title" content=" Woodscape Infrastructure - Building Structured Spaces for Modern Businesses ">
+      <meta name="description" content=" Exploring architectural innovation and quality execution with Woodscape Infrastructure. ">
+      <meta http-equiv="Cache-Control" content="no-cache" />
+      <meta http-equiv="Pragma" content="no-cache" />
+      <meta http-equiv="Expires" content="0" />
+      <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+      <link rel="icon" href="../assets/img/favicon.png" type="image/png">
+      <link rel="stylesheet" href="../assets/css/main1872.css">
+      <link rel="stylesheet" href="../assets/css/owl.carousel.min.css">
+      <link rel="stylesheet" href="../assets/css/swiper-bundle.min.css">
+      <link rel="stylesheet" href="https://use.typekit.net/xov0xjb.css">
+      <style>
+          .prj_results_graph {
+              width: 100%;
+              margin: 40px 0;
+              border-radius: 20px;
+              overflow: hidden;
+              box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+          }
+          .prj_results_graph img {
+              width: 100%;
+              display: block;
+          }
+          .stats_grid {
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 20px;
+              margin: 40px 0;
+              text-align: center;
+          }
+          .stat_item h2 {
+              font-size: 3rem;
+              color: #3330bf;
+              margin-bottom: 5px;
+          }
+          .stat_item p {
+              font-size: 0.9rem;
+              color: #666;
+              text-transform: uppercase;
+              letter-spacing: 1px;
+          }
+          @media (max-width: 768px) {
+              .stats_grid {
+                  grid-template-columns: repeat(2, 1fr);
+              }
+          }
+          
+
+          /* Hero Info Bar (v8) */
+          .hero-info-bar { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 30px 60px; color: #fff; font-size: 14px; letter-spacing: 0.5px; z-index: 10; border-top: 1px solid rgba(255,255,255,0.1); }
+          .hero-info-item { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+          .hero-info-center { font-weight: 600; }
+          .hero-info-item svg { width: 18px; height: 18px; stroke: #fff; }
+          .scroll-down-btn { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; transition: opacity 0.3s ease; }
+          .scroll-down-btn:hover { opacity: 0.8; }
+          .scroll-icon-wrap { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; }
+          
+          @media (max-width: 991px) {
+              .hero-info-bar { padding: 20px 30px; font-size: 12px; }
+              .hero-info-center { display: none; } /* Focus on year and scroll for mobile */
+          }
+          
+          .prjcntdl .prjovew { border-bottom: 1px solid #eee; padding: 20px 0; display: flex; align-items: flex-start; }
+          .prjovew1 h2 { font-size: 32px; font-weight: 700; color: #02031c; margin: 0; }
+          .prjovew2 h3 { display: none; } /* Hide redundant internal h3 */
+          .prjovew2 p { font-size: 18px; line-height: 1.6; color: #555; margin-bottom: 10px; max-width: 900px; }
+          .prjovew2 p:last-child { margin-bottom: 0; }
+          
+          /* Services Section Styling */
+          .service-tags-container { display: flex; justify-content: space-between; align-items: center; width: 100%; margin-top: 10px; }
+          .service-tags { display: flex; gap: 12px; flex-wrap: wrap; }
+          .service-tag { padding: 8px 24px; border: 1px solid #e0e0e0; border-radius: 100px; font-size: 15px; color: #02031c; background: #fff; font-weight: 500; }
+          .service-timeline { font-size: 16px; color: #666; white-space: nowrap; }
+          .service-timeline strong { color: #02031c; font-weight: 700; margin-left: 5px; }
+          
+          @media (max-width: 768px) {
+              .stats-horizontal-row { flex-direction: column; gap: 40px; }
+          }
+
+          /* Real Insights Section Styling (v6) */
+          .real-insights-section { padding: 40px 0; background: #fff; }
+          .execution-heading { font-size: 48px; font-weight: 800; color: #02031c; text-align: center; margin-bottom: 10px; line-height: 1.2; text-transform: uppercase; }
+          .gradient-text-purple { background: linear-gradient(90deg, #3330bf 0%, #8339f4 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+          .execution-subheading { font-size: 16px; color: #666; text-align: center; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto; }
+          
+          .insights-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; margin-bottom: 40px; padding: 0 20px; }
+          .insight-card { position: relative; border-radius: 20px; overflow: hidden; height: 750px; background: #000; box-shadow: 0 20px 40px rgba(0,0,0,0.1); clip-path: polygon(0 0, 85% 0, 100% 15%, 100% 100%, 0 100%) !important; }
+          .insight-card img, .insight-card video { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+          
+          .audio-toggle { position: absolute; bottom: 30px; right: 30px; width: 50px; height: 50px; background: rgba(0,0,0,0.4); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10; transition: all 0.3s ease; }
+          .audio-toggle:hover { background: rgba(0,0,0,0.6); transform: scale(1.1); }
+          .audio-toggle i { font-size: 18px; }
+          
+          /* Circular Statistics */
+          .stats-circle-container { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; padding: 40px 0; }
+          .stat-circle-item { display: flex; flex-direction: column; align-items: center; text-align: center; }
+          .stat-circle { width: 220px; height: 220px; border-radius: 50%; border: 1px solid #e0e0e0; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: all 0.3s ease; position: relative; background: #fff; }
+          .stat-circle:hover { border-color: #3330bf; transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+          .stat-circle h3 { font-size: 42px; font-weight: 800; color: #3330bf; margin: 5px 0; }
+          .stat-circle p { font-size: 14px; color: #666; font-weight: 600; }
+          .stat-circle-icon { font-size: 24px; color: #3330bf; margin-bottom: 10px; }
+          .stat-circle-icon svg { stroke: #3330bf; }
+
+          @media (max-width: 991px) {
+              .insights-grid { grid-template-columns: repeat(2, 1fr); }
+              .stats-circle-container { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+              .stat-circle { width: 180px; height: 180px; }
+              .stat-circle h3 { font-size: 32px; }
+              .service-tags-container { flex-direction: column; align-items: flex-start; gap: 25px; }
+              .prjcntdl .prjovew { padding: 60px 0; flex-direction: column; }
+              .prjovew1 { margin-bottom: 20px; }
+          }
+          @media (max-width: 600px) {
+              .insights-grid { grid-template-columns: 1fr; }
+              .execution-heading { font-size: 32px; }
+              .stats-circle-container { grid-template-columns: 1fr; }
+          }
+
+          /* Project External Links Row (v7) */
+          .project-links-row { display: flex; align-items: center; gap: 30px; padding: 40px 20px; flex-wrap: wrap; justify-content: flex-start; margin-bottom: 40px; }
+          .btn-website-go { display: flex; align-items: center; gap: 12px; background: #3330bf; color: #fff; padding: 12px 14px 12px 28px; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: 15px; transition: all 0.3s ease; }
+          .btn-website-go:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(51, 48, 191, 0.3); }
+          .arrow-circle-white { width: 32px; height: 32px; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+          .arrow-circle-white svg { stroke: #000; width: 16px; height: 16px; }
+          
+          .follow-us-text { font-size: 18px; color: #666; font-weight: 500; }
+          
+          .social-pills-container { display: flex; gap: 15px; flex-wrap: wrap; align-items: center; }
+          .social-link-pill { display: flex; align-items: center; gap: 15px; background: #fff; border: 1px solid #e0e0e0; padding: 8px 8px 8px 24px; border-radius: 100px; text-decoration: none; color: #000; font-weight: 700; font-size: 15px; transition: all 0.3s ease; min-width: 140px; }
+          .social-link-pill:hover { border-color: #3330bf; background: #fdfdfd; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+          .social-pill-icon { width: 34px; height: 34px; background: #3330bf; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+          .social-pill-icon svg { color: #fff; width: 18px; height: 18px; stroke: #fff; fill: none; }
+
+          /* White Background Theme Overrides (v9) */
+          body.project, .main, .content1, #prjcntdtl, .prjcntdl { background-color: #ffffff !important; color: #02031c !important; }
+          .prjcntdl { padding: 0 !important; background-color: transparent !important; }
+          #prjcntdtl { background-color: #ffffff !important; }
+          #contactid { background: linear-gradient(to bottom, #ffffff 150px, #0b0b0b 150px) !important; }
+          .prjcntdl .prjovew { padding: 20px 0 !important; }
+          .prjcntdl .prjovew:last-of-type { border-bottom: none !important; padding-bottom: 20px !important; }
+          /* Navbar Refinement (v20) */
+          .head { 
+            background: transparent !important; 
+            border-bottom: none !important; 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important; 
+            position: fixed !important; 
+            top: 0 !important; 
+            width: 100% !important; 
+            z-index: 1000 !important; 
+            box-shadow: none !important;
+          }
+          .hedcontainer { 
+            padding: 30px 0 !important; 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important; 
+          }
+          .clogo img { 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important; 
+            filter: none !important; /* Keep white for dark backgrounds */
+          }
+
+          /* FINAL OVERRIDE STYLES FOR CONTACT BUTTON (v18 - Sync with Index Page) */
+          .navi li.contacthm a {
+            display: flex !important;
+            align-items: center !important;
+            gap: 12px !important;
+            padding: 2px 8px 2px 24px !important;
+            background: #fff !important;
+            border-radius: 100px !important;
+            border: 1px solid #3330bf !important;
+            height: 48px !important;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05) !important;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+            text-decoration: none !important;
+            width: fit-content !important;
+            margin-top: 5px !important;
+          }
+
+          .navi li.contacthm a:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+            transform: translateY(-2px) !important;
+            background: #3330bf !important;
+          }
+
+          .contact-label {
+            color: #3330bf !important;
+            font-weight: 700 !important;
+            font-size: 14px !important;
+            letter-spacing: 0.5px !important;
+            transition: color 0.3s ease !important;
+          }
+
+          .navi li.contacthm a:hover .contact-label {
+            color: #fff !important;
+          }
+
+          .contact-icon {
+            width: 38px !important;
+            height: 38px !important;
+            background: #3330bf !important;
+            border-radius: 50% !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            transition: all 0.3s ease !important;
+            position: relative !important;
+            overflow: hidden !important;
+          }
+
+          .navi li.contacthm a:hover .contact-icon {
+            background: #fff !important;
+          }
+
+          .contact-icon-pencil {
+            width: 22px !important;
+            height: 22px !important;
+            transition: transform 0.3s ease !important;
+            z-index: 2 !important;
+          }
+
+          .contact-icon-pencil path {
+            stroke: #fff !important;
+            stroke-width: 2.5 !important;
+            transition: stroke 0.3s ease !important;
+          }
+
+          .navi li.contacthm a:hover .contact-icon-pencil path {
+            stroke: #3330bf !important;
+          }
+
+          /* Jitter Animation */
+          @keyframes pencilJitter {
+            0% { transform: translate(0,0) rotate(0); }
+            25% { transform: translate(1px, -1px) rotate(2deg); }
+            50% { transform: translate(-1px, 1px) rotate(-2deg); }
+            75% { transform: translate(1px, 1px) rotate(1deg); }
+            100% { transform: translate(0,0) rotate(0); }
+          }
+
+          .navi li.contacthm a:hover .contact-icon-pencil {
+            animation: pencilJitter 0.2s infinite ease-in-out !important;
+          }
+
+          /* Hide all default HTTrack/Theme pseudo-elements */
+          .navi li.contacthm > a::before,
+          .navi li.contacthm > a::after {
+            display: none !important;
+            content: none !important;
+          }
+
+          /* Sticky Header Styles (v20 - Footer Color & Small) */
+          .head.shead { 
+            background-color: #0b0b0b !important; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3) !important; 
+          }
+          .head.shead .hedcontainer { 
+            padding: 10px 0 !important; 
+          }
+          .head.shead .clogo img { 
+            width: 90px !important; 
+          }
+
+          /* Hero Area: White text for legibility on dark image background */
+          .prjdtl_2 h1 { color: #ffffff !important; text-shadow: 0 2px 20px rgba(0,0,0,0.4) !important; }
+          .bredcrumb li a { color: #ffffff !important; opacity: 0.8 !important; }
+          .breadcrumb-separator svg { stroke: #ffffff !important; }
+          .hero-info-bar { border-top: 1px solid rgba(255,255,255,0.2) !important; color: #ffffff !important; }
+          .hero-info-item svg { stroke: #ffffff !important; }
+          .scroll-down-btn { color: #ffffff !important; }
+          .scroll-icon-wrap { border-color: rgba(255, 255, 255, 0.4) !important; }
+          
+          .prjovew { border-bottom: 1px solid #eee !important; padding: 40px 0 !important; }
+          .prjovew1 h2 { color: #02031c !important; font-size: 32px !important; font-weight: 700 !important; margin-bottom: 20px; }
+          .prjovew2 p { color: #444 !important; line-height: 1.6; margin-bottom: 15px; }
+          .prjovew2 p:last-child { margin-bottom: 0; }
+          
+          /* Services Specific Row v17 */
+          .prjovew.services-row { display: flex !important; align-items: flex-start !important; padding: 40px 0 !important; flex-wrap: nowrap !important; border-bottom: 1px solid #eee !important; gap: 0 !important; min-height: 120px; }
+          .services-row .prjovew1 { flex: 0 0 auto !important; margin: 8px 0 0 0 !important; }
+          .services-row .prjovew1 h2 { margin: 0 !important; line-height: 1.2 !important; display: block !important; }
+          
+          .services-row .prjovew2 { flex: 1 1 auto !important; display: flex !important; align-items: center !important; justify-content: space-between !important; margin: 8px 0 0 100px !important; }
+          .service-tags-container { display: flex !important; align-items: center !important; justify-content: space-between !important; width: 100% !important; }
+          .service-tags { display: flex !important; gap: 15px !important; align-items: center !important; }
+          
+          .service-tag { background: #ffffff !important; color: #02031c !important; border: 1px solid #e0e0e0 !important; padding: 10px 24px !important; border-radius: 40px !important; font-weight: 600 !important; font-size: 14px !important; pointer-events: none; white-space: nowrap; line-height: 1.2 !important; }
+          .service-timeline { color: #888888 !important; font-size: 15px !important; margin: 0 !important; display: flex !important; align-items: center !important; white-space: nowrap; line-height: 1.2 !important; }
+          .service-timeline strong { color: #02031c !important; font-weight: 700 !important; margin-left: 6px; line-height: 1.2 !important; }
+          
+          .why-choose-section { background-color: #ffffff !important; color: #02031c !important; padding-top: 80px; }
+          .why-choose-card { border: 1px solid #eee; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+
+          /* Result Media & Social Links Restoration (v11) */
+          .results-main-graph { width: 100% !important; margin: 40px 0 !important; padding: 0 !important; }
+          .results-main-graph img { width: 100%; height: auto; border-radius: 40px; display: block; margin: 0 !important; }
+          
+          .project-links-row { display: flex; justify-content: space-between !important; align-items: center; padding: 20px 0 !important; margin: 20px 0 !important; width: 100%; flex-wrap: nowrap; }
+          .social-links-group { display: flex; align-items: center; gap: 20px; }
+          .social-pills-container { display: flex; gap: 10px; align-items: center; }
+          
+          .servgmi { margin-bottom: 40px !important; }
+          .servgmit { margin-top: 40px !important; margin-bottom: 40px !important; }
+          
+          footer { padding-top: 60px !important; background-color: #0b0b0b !important; }
+          .contctcls { padding: 40px 10% !important; margin: 0 !important; border-radius: 50px 50px 0 0 !important; }
+          #contactid { margin-top: 40px !important; padding-bottom: 0 !important; }
+          
+          @media (max-width: 1200px) {
+              .project-links-row { flex-wrap: wrap; gap: 30px; }
+              .results-main-graph { width: 100%; margin-left: 0; }
+          }
+      </style>
+<style>
+.why-choose-section {
+    background-color: none;
+    padding: 40px 0 120px;
+    color: #fff;
+    text-align: center;
+}
+.why-choose-header h2 {
+    font-size: 4.5vw;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+}
+.gradient-text {
+    background: linear-gradient(to bottom, #d697ff, #8339f4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.why-choose-header p {
+    font-size: 1.2vw;
+    color: #fff;
+    max-width: 900px;
+    margin: 40px auto 40px;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+.why-choose-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.why-choose-card {
+    width: 48.5%; /* 2 columns */
+    background: #ffffff;
+    padding: 50px 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row; /* Horizontal */
+    align-items: flex-start;
+    text-align: left;
+    min-height: 280px;
+    border-radius: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+.why-choose-card:hover {
+    transform: translateY(-5px);
+}
+.card-header-circles {
+    display: flex;
+    align-items: center;
+    margin-right: 35px;
+    flex: 0 0 130px; /* Fixed width for circles */
+}
+.number-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a342f5 0%, #6c42f5 100%);
+    color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.arrow-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+.arrow-circle svg {
+    width: 24px;
+    height: 24px;
+}
+.card-content h3 {
+    color: #02031c;
+    font-size: 1.8vw;
+    font-weight: 600;
+    margin-bottom: 20px;
+    max-width: 80%;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+}
+.card-content p {
+    color: #555555;
+    font-size: 1vw;
+    line-height: 1.5;
+    max-width: 80%;
+    padding-bottom: 0;
+    opacity: 0.85;
+}
+
+/* Pagination Styles */
+.pagination-container {
+    padding: 40px 5% 0;
+    display: flex;
+    justify-content: flex-end;
+    background-color: transparent;
+}
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.page-link {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none !important;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.page-link:hover {
+    border-color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+.page-link.active {
+    background-color: #fff;
+    color: #02021e;
+    border-color: #fff;
+    font-weight: 700;
+}
+.page-link svg {
+    width: 20px;
+    height: 20px;
+}
+.page-dots {
+    color: #fff;
+    font-size: 18px;
+    margin: 0 5px;
+    opacity: 0.6;
+}
+
+/* Responsive */
+@media (max-width: 1300px) {
+    .card-content h3 {
+        font-size: 2.5vw;
+    }
+}
+@media (max-width: 1200px) {
+    .why-choose-card {
+        padding: 35px;
+    }
+}
+@media (max-width: 991px) {
+    .why-choose-card {
+        width: 100%;
+        max-width: 650px;
+        min-height: auto;
+    }
+    .why-choose-header h2 {
+        font-size: 8vw;
+    }
+    .why-choose-header p {
+        font-size: 3vw;
+    }
+    .card-content h3 {
+        font-size: 4.5vw;
+        max-width: 100%;
+    }
+    .card-content p {
+        font-size: 3vw;
+        max-width: 100%;
+    }
+    .pagination-container {
+        padding: 30px 0 30px;
+        justify-content: center;
+    }
+    .page-link {
+        width: 44px;
+        height: 44px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 768px) {
+    .why-choose-section {
+        padding: 80px 0;
+    }
+    .why-choose-header h2 {
+        font-size: 10vw;
+    }
+    .why-choose-header p {
+        font-size: 4vw;
+    }
+    .why-choose-card {
+        padding: 40px 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .card-header-circles {
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+    .number-circle {
+        width: 60px;
+        height: 60px;
+        font-size: 20px;
+    }
+    .arrow-circle {
+        width: 50px;
+        height: 50px;
+    }
+    .card-content h3 {
+        font-size: 6vw;
+    }
+    .card-content p {
+        font-size: 4vw;
+    }
+    .pagination {
+        gap: 10px;
+    }
+    .page-link {
+        width: 38px;
+        height: 38px;
+        font-size: 13px;
+    }
+}
+
+/* Page-specific visual adjustments */
+.fc-label {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.industry-filter > h5 {
+    border-bottom: none !important;
+    padding-bottom: 0;
+}
+
+.industry-list {
+    padding-top: 28px;
+}
+
+.hedcontainer,
+.head.shead .hedcontainer {
+    border-bottom: none !important;
+}
+</style>
+</head>
+<body class="project">
+      <div class="main">
+         <header><div class="head">
+        <div class="hedcontainer clearfix">
+            <div class="hedleft">
+                <div class="clogo"><a href="../index.html"><img loading="lazy" src="../assets/img/logo.png" alt="logo"></a></div>
+            </div>
+            <div class="hedright">
+                <ul class="navi desk">
+                    <li class="contacthm"><a href="#"><span class="contact-label">CONTACT US</span><span class="contact-icon" aria-hidden="true"><span class="contact-icon-line"></span><svg class="contact-icon-pencil" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path pathLength="100" d="M4 20L8.5 18.8L18.2 9.1C18.7 8.6 18.7 7.8 18.2 7.3L16.7 5.8C16.2 5.3 15.4 5.3 14.9 5.8L5.2 15.5L4 20Z" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path pathLength="100" d="M13.8 6.9L17.1 10.2" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+                </ul>
+                <div class="phmenu">
+                    <a href="#" class="mnulnk">
+                        <span></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="submenu">
+        <div class="mmolay"></div>
+        <div class="sbmnu">
+            <div class="sbmnu5">
+                <div class="sbmnu1">
+                    <div class="ddsdm">
+                        <a href="../services/design.html">
+                            <div class="ddsdmig">
+                                <div class="ddsdmig1"><img loading="lazy" src="../assets/storage/Services/January2024/c3hKIfIFtgroojuZjuPY.png" alt="Design"></div>
+                                <div class="ddsdmig2">
+                                    <div class="diagonal">
+                                        <div class="dgnl"><svg viewBox="0 0 24 24" fill="none" stroke="#000" xmlns="http://www.w3.org/2000/svg"><path d="M6 18L18 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 6H18V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                                        <div class="dgnl1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M6 18L18 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 6H18V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ddsdmtxt">
+                                <h3>Design</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <ul class="ddsdml">
+                        <li><a href="../service/uiux-design.html">UI/UX Design</a></li>
+                        <li><a href="../service/web-design.html">Web Design</a></li>
+                        <li><a href="../service/landing-page-design.html">Landing Page Design</a></li>
+                        <li><a href="../service/mobile-app-design.html">Mobile App Design</a></li>
+                        <li><a href="../service/branding.html">Branding</a></li>
+                    </ul>
+                </div>
+                <div class="sbmnu1">
+                    <div class="ddsdm">
+                        <a href="../services/development.html">
+                            <div class="ddsdmig">
+                                <div class="ddsdmig1"><img loading="lazy" src="../assets/storage/Services/January2024/9I7KVDbsIwkiKxRWZL8P.png" alt="Development"></div>
+                                <div class="ddsdmig2">
+                                    <div class="diagonal">
+                                        <div class="dgnl"><svg viewBox="0 0 24 24" fill="none" stroke="#000" xmlns="http://www.w3.org/2000/svg"><path d="M6 18L18 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 6H18V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                                        <div class="dgnl1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M6 18L18 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 6H18V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ddsdmtxt">
+                                <h3>Development</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <ul class="ddsdml">
+                        <li><a href="../service/web-development.html">Web development</a></li>
+                        <li><a href="../service/backend-development.html">Backend development</a></li>
+                        <li><a href="../service/cms-development.html">CMS development</a></li>
+                    </ul>
+                </div>
+                <div class="sbmnu1">
+                    <div class="ddsdm">
+                        <a href="../services/digital-marketing.html">
+                            <div class="ddsdmig">
+                                <div class="ddsdmig1"><img loading="lazy" src="../assets/storage/Services/January2024/KluTcZa5Wi2oWllXNdGs.png" alt="Digital Marketing"></div>
+                                <div class="ddsdmig2">
+                                    <div class="diagonal">
+                                        <div class="dgnl"><svg viewBox="0 0 24 24" fill="none" stroke="#000" xmlns="http://www.w3.org/2000/svg"><path d="M6 18L18 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 6H18V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                                        <div class="dgnl1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M6 18L18 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 6H18V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ddsdmtxt">
+                                <h3>Digital Marketing</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <ul class="ddsdml">
+                        <li><a href="../service/pay-per-click-ppc-advertising.html">Pay-Per-Click (PPC) Advertising</a></li>
+                        <li><a href="../service/social-media-marketing.html">Social Media Marketing</a></li>
+                        <li><a href="../service/search-engine-optimization.html">Search Engine Optimization</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="sldmnu">
+        <div class="opens">
+            <ul class="opts">
+                <li>
+                    <a href="#">Services</a>
+                    <ul class="mbsbmnu">
+                        <li><a href="../services/design.html">Design</a></li>
+                        <li><a href="../services/development.html">Development</a></li>
+                        <li><a href="../services/digital-marketing.html">Digital Marketing</a></li>
+                    </ul>
+                </li>
+                <li><a href="../index.html">projects</a></li>
+                <li><a href="../blogs.html">our blog</a></li>
+                <li><a href="../our-process.html">Our Process</a></li>
+                <li><a href="../about-us.html">about us</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+         <article>
+            <div class="content1">
+                <section id="prj_detail">
+                    <div class="prj_dtl">
+                        <div class="prjdtl_baner">
+                           <div class="prjdtl_1">
+                               <div class="desk1"><img loading="lazy" src="../assets/img/woodscapepdbg.png" alt="Woodscape Infrastructure Hero"></div>
+                               <div class="mob1"><img loading="lazy" src="../assets/img/woodscapepdbg.png" alt="Woodscape Infrastructure Hero"></div>
+                           </div>
+                            <div class="prjdtl_2">
+                                <ul class="bredcrumb">
+                                    <li><a href="../index.html">ALL PROJECTS</a></li>
+                                    <li><a href="#">CONSTRUCTION</a></li>
+                                    <li><a href="#">WOODSCAPE</a></li>
+                                    </ul>
+                                <h1>BUILDING STRUCTURED SPACES FOR MODERN BUSINESSES</h1>
+                            </div>
+                            
+                            <!-- <a href="#prjcntdtl" class="downarw conlocs desk">scroll</a> -->
+                            
+                            <!-- Hero Info Bar v8 -->
+                            <div class="hero-info-bar">
+                                <div class="hero-info-item">
+                                    <span class="hero-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+                                    2019 - 2024
+                                </div>
+                                <div class="hero-info-item hero-info-center">
+                                    INDUSTRY : CONSTRUCTION
+                                </div>
+                                <div class="hero-info-item">
+                                    <a href="#prjcntdtl" class="scroll-down-btn">
+                                        <span class="hero-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12l4 4 4-4"/></svg></span>
+                                        SCROLL
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="prjcntdtl">
+                   <div class="container">
+                    <div class="prjcntdl">
+                        <div class="prjovew">
+                           <div class="prjovew1"><h2>Overview</h2></div>
+                           <div class="prjovew2">
+                               <p>Woodscape Infrastructure is a commercial construction and interior solutions company dedicated to delivering functional, high-quality spaces for modern businesses. With strong expertise in on-ground execution and project delivery, the company had already built a solid operational foundation. However, their external brand presence did not reflect the true scale, quality, and professionalism of their work.</p>
+                               <p>The goal was to reposition Woodscape as a structured, reliable, and premium commercial partner — one that businesses can confidently trust for complete, end-to-end construction and interior execution.</p>
+                           </div>
+                        </div>
+
+                        <div class="prjovew">
+                           <div class="prjovew1"><h2>Problem</h2></div>
+                           <div class="prjovew2">
+                               <p>Despite having proven project experience, Woodscape lacked a clearly defined brand identity and a consistent digital presence. Their communication across platforms was unstructured, and there was no strong positioning to differentiate them in a highly competitive construction and interiors market.</p>
+                               <p>This gap led to low brand visibility and limited inbound inquiries, forcing the business to rely heavily on referrals and offline connections. Without a predictable lead generation system, growth remained inconsistent and dependent on external factors rather than a controlled strategy.</p>
+                           </div>
+                        </div>
+
+                        <div class="prjovew">
+                           <div class="prjovew1"><h2>Solution</h2></div>
+                           <div class="prjovew2">
+                               <p>DSIGNXT approached this challenge by building a structured brand and marketing system tailored for scalability. We redefined Woodscape’s brand positioning to emphasize professionalism, reliability, and execution excellence - aligning their communication with the quality of their work.</p>
+                               <p>A consistent visual identity and messaging framework were implemented across all platforms, ensuring clarity and brand recall. In addition, we developed a strong digital presence through a strategic website and social media ecosystem that effectively showcased their projects, capabilities, and expertise.</p>
+                               <p>The focus was not just on design outputs, but on creating a performance-driven system that continuously attracts, engages, and converts potential clients into business opportunities.</p>
+                           </div>
+                        </div>
+
+                        <div class="prjovew services-row">
+                           <div class="prjovew1"><h2>Services</h2></div>
+                           <div class="prjovew2">
+                               <div class="service-tags-container">
+                                   <div class="service-tags">
+                                       <span class="service-tag">Digital</span>
+                                       <span class="service-tag">Website & UI/UX</span>
+                                       <span class="service-tag">Branding</span>
+                                       <span class="service-tag">Print</span>
+                                   </div>
+                                   <div class="service-timeline">
+                                       Timeline : <strong>2 Months</strong>
+                                   </div>
+                               </div>
+                           </div>
+                        </div>
+
+                        <!-- Results Visual v10 (Extended Left) -->
+                        <div class="servgmi results-main-graph">
+                            <img loading="lazy" src="../assets/img/woodscaperesult.png" alt="Woodscape Results Graph">
+                        </div>
+
+                        <!-- Website & Social Links Row v10 (Space Between) -->
+                        <div class="project-links-row">
+                            <a href="https://woodscapeinfrastructure.com/" target="_blank" class="btn-website-go">
+                                Go to website
+                                <div class="arrow-circle-white">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+                                </div>
+                            </a>
+
+                            <div class="social-links-group">
+                                <div class="follow-us-text">Follow us here:</div>
+                                <div class="social-pills-container">
+                                    <a href="https://www.instagram.com/dsignxt/" target="_blank" class="social-link-pill">
+                                        Instagram
+                                        <div class="social-pill-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                        </div>
+                                    </a>
+                                    <a href="https://www.facebook.com/dsignxt" target="_blank" class="social-link-pill">
+                                        Facebook
+                                        <div class="social-pill-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                        </div>
+                                    </a>
+                                    <a href="https://www.linkedin.com/company/dsignxt/" target="_blank" class="social-link-pill">
+                                        LinkedIn
+                                        <div class="social-pill-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                        </div>
+                                    </a>
+                                    <a href="https://www.youtube.com/@dsignxt" target="_blank" class="social-link-pill">
+                                        YouTube
+                                        <div class="social-pill-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.42a2.78 2.78 0 0 0-1.94 2C1 8.14 1 12 1 12s0 3.86.46 5.58a2.78 2.78 0 0 0 1.94 2c1.72.42 8.6.42 8.6.42s6.88 0 8.6-.42a2.78 2.78 0 0 0 1.94-2C23 15.86 23 12 23 12s0-3.86-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon></svg>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="servgmi">
+                            <img loading="lazy" src="../assets/img/woodscapelogobanner.png" alt="Woodscape Branding">
+                        </div>
+                        <div class="servgmit">
+                            <div class="servgmit1">
+                                <img loading="lazy" src="../assets/img/woodscapeiamges1.png" alt="Web Mockups">
+                            </div>
+                            <div class="servgmit1">
+                                <img loading="lazy" src="../assets/img/woodscapeimages2.png" alt="Social Media Campaign">
+                            </div>
+                        </div>
+
+                        <div class="servgmi">
+                            <img loading="lazy" src="../assets/img/woodscapesposts.png" alt="Woodscape Branding">
+                        </div>
+                        <div class="servgmi">
+                            <img loading="lazy" src="../assets/img/woodscapestories.png" alt="Woodscape Branding">
+                        </div>
+                        
+                    
+                        <!-- Real Insights & Circular Stats Reconstruction v6 -->
+                        <div class="real-insights-section">
+                            <div class="row text-center">
+                                <h2 class="execution-heading">REAL INSIGHTS FROM <br><span class="gradient-text-purple">REAL EXECUTION</span></h2>
+                                <p class="execution-subheading">How Woodscape approaches commercial construction, client decisions, and project success.</p>
+                            </div>
+                            <div class="insights-grid">
+                                <div class="insight-card">
+                                    <button class="audio-toggle" onclick="toggleVideoAudio(this, 'vdo1')">
+                                        <svg class="mute-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                                    </button>
+                                    <video autoplay loop muted playsinline class="insight-video" id="vdo1">
+                                        <source src="../assets/videos/cv1.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                                <div class="insight-card">
+                                    <button class="audio-toggle" onclick="toggleVideoAudio(this, 'vdo2')">
+                                        <svg class="mute-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                                    </button>
+                                    <video autoplay loop muted playsinline class="insight-video" id="vdo2">
+                                        <source src="../assets/videos/cv4.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                                <div class="insight-card">
+                                    <button class="audio-toggle" onclick="toggleVideoAudio(this, 'vdo3')">
+                                        <svg class="mute-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                                    </button>
+                                    <video autoplay loop muted playsinline class="insight-video" id="vdo3">
+                                        <source src="../assets/videos/cv7.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                            </div>
+
+                            <div class="stats-circle-container">
+                                <div class="stat-circle-item">
+                                    <div class="stat-circle">
+                                        <div class="stat-circle-icon">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                                        </div>
+                                        <h3>10M</h3>
+                                        <p>Reach Generated</p>
+                                    </div>
+                                </div>
+                                <div class="stat-circle-item">
+                                    <div class="stat-circle">
+                                        <div class="stat-circle-icon">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                                        </div>
+                                        <h3>1000+</h3>
+                                        <p>Leads Per Month</p>
+                                    </div>
+                                </div>
+                                <div class="stat-circle-item">
+                                    <div class="stat-circle">
+                                        <div class="stat-circle-icon">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-5c1.62-2.2 5-3 5-3"></path><path d="M12 15v5s3.03-.55 5-2c2.2-1.62 3-5 3-5"></path></svg>
+                                        </div>
+                                        <h3>10X</h3>
+                                        <p>Lead Growth</p>
+                                    </div>
+                                </div>
+                                <div class="stat-circle-item">
+                                    <div class="stat-circle">
+                                        <div class="stat-circle-icon">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                                        </div>
+                                        <h3>80%</h3>
+                                        <p>Inbound Business</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                   </div>
+                </section>
+                
+                <section id="contactid">
+        <div class="contctcls">
+            <div class="contctcls1 botm4">
+                <div class="cnt_discus">
+                    <h3>Ready to discuss your project with us?</h3>
+                    <p class="redydisp">Let’s talk about how we can craft a user experience that not only looks great but drives real growth for your product.</p>
+                    <div class="cntcntlk">
+                        <div class="faqrma"><a href="../contact-us.html" class="">
+                                <div class="btntxt nroml">
+                                    <div class="nrml">Contact us</div>
+                                    <div class="nrml1">Contact us</div>
+                                </div>
+                                <div class="btnicon">
+                                    <div class="btnicon1">
+                                        <div class="btnicon11">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" fill="none" stroke="CurrentColor" viewBox="0 0 16 16">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2 3.997c0-.736.597-1.333 1.333-1.333h9.334c.736 0 1.333.597 1.333 1.333v9.334c0 .736-.597 1.333-1.333 1.333H3.333A1.333 1.333 0 0 1 2 13.331V3.997Z" clip-rule="evenodd"></path>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.664 1.336v2.667M5.336 1.336v2.667M2 6.664h12"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="btnicon11 btnicon12">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" fill="none" stroke="CurrentColor" viewBox="0 0 16 16">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2 3.997c0-.736.597-1.333 1.333-1.333h9.334c.736 0 1.333.597 1.333 1.333v9.334c0 .736-.597 1.333-1.333 1.333H3.333A1.333 1.333 0 0 1 2 13.331V3.997Z" clip-rule="evenodd"></path>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.664 1.336v2.667M5.336 1.336v2.667M2 6.664h12"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="btnicon2"></div>
+                                </div>
+                            </a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+            </div>
+         </article>
+      </div>
+<footer class="new-footer-section">
+            <div class="container new-footer-container">
+                <div class="new-footer-top">
+                    <!-- Column 1 -->
+                    <div class="new-footer-col1">
+                        <img loading="lazy" src="../assets/img/logo.png" alt="Dsignxt" class="new-footer-logo">
+                        <h3 class="new-footer-heading">Subscribe to our newsletter to<br>stay in touch with the latest.</h3>
+                        <form class="new-footer-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </button>
+                        </form>
+                    </div>
+                    <!-- Column 2 -->
+                    <div class="new-footer-col2">
+                        <ul class="new-footer-links">
+                            <li><a href="#">Industries</a></li>
+                            <li><a href="#">Case Studies</a></li>
+                            <li><a href="#">Why Dsignxt</a></li>
+                        </ul>
+                        <div class="new-footer-social">
+                            <p>FOLLOW US HERE:</p>
+                            <ul class="social-icons">
+                                <li><a href="https://www.instagram.com/dsignxt/" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a></li>
+                                <li><a href="https://www.facebook.com/dsignxt" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a></li>
+                                <li><a href="https://x.com/dsignxt" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 3 10.5 12 3 21 6 21 12 13.8 18 21 21 21 13.5 12 21 3 18 3 12 10.2 6 3 3 3"></polygon></svg></a></li>
+                                <li><a href="#" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Column 3 -->
+                    <div class="new-footer-col3">
+                        <div class="footer-contact-item">
+                            <p class="fc-label">CALL</p>
+                            <div class="fc-info">
+                                <span class="fc-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.05 5A5 5 0 0 1 19 8.95M15.05 1A9 9 0 0 1 23 8.94m-1 7.98v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span>
+                                <a href="tel:+919087795577">+91 9087795577</a>
+                            </div>
+                        </div>
+                        <div class="footer-contact-item">
+                            <p class="fc-label">MAIL ID</p>
+                            <div class="fc-info">
+                                <span class="fc-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></span>
+                                <a href="mailto:hello@dsignxt.com">hello@dsignxt.com</a>
+                            </div>
+                        </div>
+                        <div class="footer-contact-item">
+                            <p class="fc-label">OFFICES IN</p>
+                            <div class="fc-info">
+                                <span class="fc-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"></circle><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"></path></svg></span>
+                                <span>Chennai • Bangalore • Texas (USA)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="new-footer-bottom">
+                    <p>© Dsignxt. All rights reserved</p>
+                </div>
+            </div>
+         </footer>
+</body>
+    <style>
+        /* FINAL OVERRIDE STYLES FOR CONTACT BUTTON */
+        .navi li.contacthm a {
+          display: flex !important;
+          align-items: center !important;
+          gap: 12px !important;
+          padding: 8px 12px 8px 24px !important;
+          background: #fff !important;
+          border-radius: 100px !important;
+          border: 1px solid #3330bf !important;
+          height: 48px !important;
+          box-shadow: 0 4px 6px rgba(0,0,0,0.05) !important;
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+          text-decoration: none !important;
+          width: fit-content !important;
+          margin-top: 10px !important;
+        }
+
+        .navi li.contacthm a:hover {
+          box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+          transform: translateY(-2px) !important;
+          background: #3330bf !important;
+        }
+
+        .contact-label {
+          color: #3330bf !important;
+          font-weight: 700 !important;
+          font-size: 14px !important;
+          letter-spacing: 0.5px !important;
+          transition: color 0.3s ease !important;
+        }
+
+        .navi li.contacthm a:hover .contact-label {
+          color: #fff !important;
+        }
+
+        .contact-icon {
+          width: 38px !important;
+          height: 38px !important;
+          background: #3330bf !important;
+          border-radius: 50% !important;
+          display: flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          transition: all 0.3s ease !important;
+          position: relative !important;
+          overflow: hidden !important;
+        }
+
+        .navi li.contacthm a:hover .contact-icon {
+          background: #fff !important;
+        }
+
+        .contact-icon-pencil {
+          width: 22px !important;
+          height: 22px !important;
+          transition: transform 0.3s ease !important;
+          z-index: 2 !important;
+        }
+
+        .contact-icon-pencil path {
+          stroke: #fff !important;
+          stroke-width: 2.5 !important;
+          transition: stroke 0.3s ease !important;
+        }
+
+        .navi li.contacthm a:hover .contact-icon-pencil path {
+          stroke: #3330bf !important;
+        }
+
+        @keyframes pencilJitter {
+          0% { transform: translate(0,0) rotate(0); }
+          25% { transform: translate(1px, -1px) rotate(2deg); }
+          50% { transform: translate(-1px, 1px) rotate(-2deg); }
+          75% { transform: translate(1px, 1px) rotate(1deg); }
+          100% { transform: translate(0,0) rotate(0); }
+        }
+
+        .navi li.contacthm a:hover .contact-icon-pencil {
+          animation: pencilJitter 0.2s infinite ease-in-out !important;
+        }
+
+        .navi li.contacthm > a::before,
+        .navi li.contacthm > a::after {
+          display: none !important;
+          content: none !important;
+        }
+    </style>
+    <script>
+    // Audio Toggle SVGs
+    var muteIconSvg = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>';
+    var unmuteIconSvg = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
+
+    function toggleVideoAudio(btn, videoId) {
+        console.log('Toggle Clicked:', videoId);
+        var video = document.getElementById(videoId);
+        if (!video) {
+            console.error('Video not found:', videoId);
+            return;
+        }
+
+        var allVideos = document.querySelectorAll('.insight-video');
+        var allBtns = document.querySelectorAll('.audio-toggle');
+        var wasMuted = video.muted;
+
+        // Reset all states (exclusive audio)
+        for (var i = 0; i < allVideos.length; i++) {
+            allVideos[i].muted = true;
+        }
+        for (var j = 0; j < allBtns.length; j++) {
+            allBtns[j].innerHTML = muteIconSvg;
+        }
+
+        if (wasMuted) {
+            video.muted = false;
+            video.volume = 1.0;
+            btn.innerHTML = unmuteIconSvg;
+            console.log('Video Unmuted:', videoId);
+            video.play().catch(function(e) { console.warn('Play error:', e); });
+        } else {
+            video.muted = true;
+            btn.innerHTML = muteIconSvg;
+            console.log('Video Muted:', videoId);
+        }
+    }
+
+    $(document).ready(function() {
+        // Sticky Header scroll logic (Pelikas style)
+        $(window).scroll(function() {
+            if ($(this).scrollTop() > 50) {
+                $('.head').addClass('shead');
+            } else {
+                $('.head').removeClass('shead');
+            }
+        });
+
+        // Smooth Scroll for "scroll" button
+        $('.conlocs').click(function(e) {
+            e.preventDefault();
+            var target = $($(this).attr('href'));
+            if (target.length) {
+                var stOff = target.offset().top - $('.head').outerHeight();
+                $('html, body').animate({
+                    scrollTop: stOff
+                }, 800);
+            }
+        });
+
+        // Contact redirection (bypass popup, redirect to contact-us.html)
+        $('.navi li.contacthm a, .faqrma a, .footer-contact-item a').on('click', function(e) {
+            var href = $(this).attr('href');
+            if (href === '#' || href === 'javascript:void(0)') {
+                e.preventDefault();
+                window.location.href = '../contact-us.html';
+            }
+        });
+    });
+    </script>
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script>
+        const lenis = new Lenis();
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+    </script>
+</html>
